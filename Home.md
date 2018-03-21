@@ -7,6 +7,6 @@
 ### - Mac
 ### - Linux
 ## 3. Interpretation of Program Output
-## Input Mode
-## Description of Algorithm
-## Possible Future Directions
+## 4. [Input Mode](https://github.com/juliomarcopineda/peptide-serum-stability/wiki/Input-Mode)
+## 5. Description of Algorithm
+## 6. Possible Future Directions
