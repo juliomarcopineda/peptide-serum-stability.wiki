@@ -2,10 +2,10 @@
 
 # Table of Contents
 1. Start-up / Installation Guide
+2. Interactive Mode
 * Windows
 * Mac
 * Linux
-2. Interactive Mode
 3. Interpretation of Program Output
 4. Input Mode
 5. Description of Algorithm
