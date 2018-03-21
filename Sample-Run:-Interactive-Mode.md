@@ -45,8 +45,24 @@ This command of peptide-serum-stability allows you to enter mass spectrometry da
 
 * If you want to try other data and/or thresholds, enter `Y`.
 * You can exit the (C)ompare command by entering, `N`.
-* To properly interpret the output of the program, especially suggested fragments with the `#` character, please visit [Interpretation of Program Output](https://github.com/juliomarcopineda/peptide-serum-stability/wiki/Interpretation-of-Program-Output)
-## Windows
+* To properly interpret the output of the program, especially suggested fragments with the `#` character, please visit [Interpretation of Program Output](https://github.com/juliomarcopineda/peptide-serum-stability/wiki/Interpretation-of-Program-Output).
 
+### (P)rint
+This command of the peptide-serum-stability allows you to view the generated fragments from the input peptide given a certain length.
+
+* Enter `P` and enter the desired size. We will use fragment length of `5`.
+
+![](https://github.com/juliomarcopineda/peptide-serum-stability/blob/master/wikiImages/print.png)
+
+* Once more, if you need guidance to interpret the format of the program output, please visit [Interpretation of Program Output](https://github.com/juliomarcopineda/peptide-serum-stability/wiki/Interpretation-of-Program-Output).
+* If you want to print other fragment sizes, enter `Y`.
+* You can exit the (P)rint command by entering, `N`.
+
+### (Q)uit
+To exit the program enter `Q`
+
+![](https://github.com/juliomarcopineda/peptide-serum-stability/blob/master/wikiImages/quit.png)
+
+## Windows
 
 ## Mac
