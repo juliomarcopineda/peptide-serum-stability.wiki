@@ -20,14 +20,14 @@ If you want to use the other mode please visit [Input Mode](https://github.com/j
 ![](https://github.com/juliomarcopineda/peptide-serum-stability/blob/master/wikiImages/interactive_start.png)
 
 * Input the desired peptide sequence. For this guide, we will use a cyclic peptide with a disulfide linker:
-**CGYEQDPWGVRYWYGCkkk(K-Biotin)**
-
-Note that the program uses the character `B` for Biotin
+**CGYEQDPWGVRYWYGCkkk(K-Biotin)**. Note that the program uses the character `B` for Biotin
+* The program prompts you of what type of peptide you will analyze. The current implementation has four types of peptides: `linear`, `amide`, `DFBP`, `disulfide`.
 
 ![](https://github.com/juliomarcopineda/peptide-serum-stability/blob/master/wikiImages/input_sequence.png)
 
 * The program needs to know where the linker is connected to the peptide to form the cyclic connection. For our test peptide, the connection is in the 1st and 16th position. The program uses 0-index, thus we enter index 0 and index 15.
 * The program expects a list of the indices delimited by a comma. Thus, we enter `0,15`
+* If you enter `linear`, the program will not prompt you for these indices.
 
 ![](https://github.com/juliomarcopineda/peptide-serum-stability/blob/master/wikiImages/connections.png)
 
@@ -38,12 +38,14 @@ This command of peptide-serum-stability allows you to enter mass spectrometry da
 
 ![](https://github.com/juliomarcopineda/peptide-serum-stability/blob/master/wikiImages/start_C.png)
 
+* Enter the mass spectrometry measurement you want to check. We will use `1311.63` Daltons.
+* Enter the threshold to be used when comparing theoretical molecular weights to the input data. We will use `2.0` as a threshold.
 
+![](https://github.com/juliomarcopineda/peptide-serum-stability/blob/master/wikiImages/suggested_fragments.png)
 
-
-
-
-
+* If you want to try other data and/or thresholds, enter `Y`.
+* You can exit the (C)ompare command by entering, `N`.
+* To properly interpret the output of the program, especially suggested fragments with the `#` character, please visit [Interpretation of Program Output](https://github.com/juliomarcopineda/peptide-serum-stability/wiki/Interpretation-of-Program-Output)
 ## Windows
 
 
