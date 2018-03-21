@@ -1,5 +1,5 @@
 # **Welcome to the peptide-serum-stability wiki!**
-# Introduction
+# Background
 peptide-serum-stability assists in the analysis of peptide fragments in peptide serum stability studies.
 
 Serum stability studies assess the ability of a peptide to resist degradation by serum proteases. During the study, the peptide is incubated in serum and then aliquots are taken from the serum periodically. These aliquots are analyzed using mass spectrometry (such as MALDI-ToF) and measurements from the mass spectrometry is produced.
