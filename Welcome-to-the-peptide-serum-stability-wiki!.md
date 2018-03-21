@@ -1,4 +1,3 @@
-# **Welcome to the peptide-serum-stability wiki!**
 # Background
 peptide-serum-stability assists in the analysis of peptide fragments in peptide serum stability studies.
 
