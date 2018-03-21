@@ -9,4 +9,5 @@ Download the runnable JAR file of the peptide-serum-stability program from this 
 
 ## 3. Move stability.jar to your desired directory
 The location of the JAR file in your machine will determine where you will run the program. Move the JAR file to where you want to run the program.
- 
+
+**Please visit [Sample Run: Interactive Mode](https://github.com/juliomarcopineda/peptide-serum-stability/wiki/Sample-Run:-Interactive-Mode) if you need more instruction how to run the program**.
