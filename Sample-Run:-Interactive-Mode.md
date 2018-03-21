@@ -1,4 +1,3 @@
-# Sample Run: Interactive Mode
 Running Java files require using the JVM (Java Virtual Machine). The most common way to run JAR files uses the following commands in the command line:
 
 `java -jar <jar-file-name>.jar <arguments>`
