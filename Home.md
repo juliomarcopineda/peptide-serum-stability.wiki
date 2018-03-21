@@ -2,7 +2,7 @@
 
 # Table of Contents
 1. Start-up / Installation Guide
-2. Interactive Mode
+2. Sample Run: Interactive Mode
 * Windows
 * Mac
 * Linux
