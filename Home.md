@@ -2,7 +2,7 @@
 
 # Table of Contents
 ## 1. [Start-up / Installation Guide](https://github.com/juliomarcopineda/peptide-serum-stability/wiki/Start-up---Installation-Guide)
-## 2. Sample Run: Interactive Mode
+## 2. [Sample Run: Interactive Mode](https://github.com/juliomarcopineda/peptide-serum-stability/wiki/Sample-Run:-Interactive-Mode)
 ### - Windows
 ### - Mac
 ### - Linux
