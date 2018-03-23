@@ -102,7 +102,7 @@ The illustration for this branch as follows:
 |\|| | | | | | | | | | | | | | |\|| | | | | |
 |__*C*__|__*G*__|__*Y*__|__*E*__|~~Q~~|~~D~~|~~P~~|~~W~~|~~G~~|~~V~~|~~R~~|~~Y~~|__*W*__|__*Y*__|__*G*__|__*C*__|__*K*__|__*K*__|__*K*__|__*K*__|__*B*__|
 
-We replace the connection between the linker and the peptide with the `#` symbol. We have labeled the horizontal parts of the illustration for convenience.
+We re-arrange this illustration such that the linker is vertical. Then we replace the connection with the linker with `#` and label the horizontal linear fragments for convenience.
 
 | | | | | | | | | | |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
