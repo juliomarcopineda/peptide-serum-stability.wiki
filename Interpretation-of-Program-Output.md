@@ -93,7 +93,7 @@ Now we have the output we obtained from the program: `CG#SS#RYWYGCK`.
 ## Another example
 Let's explore another example for further clarification of the branched fragment convention.
 
-Suppose we have the output `CGYE#SS#WYGCKKKB.
+Suppose we have the output `CGYE#SS#WYGCKKKB`.
 
 The illustration for this branch as follows:
 
@@ -106,11 +106,11 @@ We replace the connection between the linker and the peptide with the `#` symbol
 
 | | | | | | | | | | |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-|__*(1)*__| | | | | |C|G|Y|E|
-| | | | | | |#| | | |
-| | | | | | |S| | | |
-| | | | | | |S| | | |
-| | | | | | |#| | | |
+|__*(1)*__| | |C|G|Y|E| | | |
+| | | |#| | | | | | |
+| | | |S| | | | | | |
+| | | |S| | | | | | |
+| | | |#| | | | | | |
 |__*(2)*__|W|Y|G|C|K|K|K|K|B|
 
 Then let's follow the branched fragment convention step by step.
